@@ -1,0 +1,49 @@
+{
+  "voxy.config.title": "Voxy",
+
+  "voxy.config.general": "Geral",
+  "voxy.config.rendering": "Renderização",
+
+  "voxy.config.general.enabled": "Ativar Voxy",
+  "voxy.config.general.enabled.tooltip": "Ativa ou desativa completamente o Voxy",
+
+  "voxy.config.general.serviceThreads": "Threads de serviço",
+  "voxy.config.general.serviceThreads.tooltip": "Número de threads que o pool de threads de serviço pode usar",
+
+  "voxy.config.general.useSodiumBuilder": "Usar threads do Sodium",
+  "voxy.config.general.useSodiumBuilder.tooltip": "Usa as threads de construção do Sodium como parte do pool de threads do Voxy. Isso pode reduzir travamentos e lentidão ao se mover rapidamente com a distância de renderização alta",
+
+  "voxy.config.general.ingest": "Processamento de chunks",
+  "voxy.config.general.ingest.tooltip": "Ativa ou desativa a capacidade do Voxy de converter chunks novos em LODs",
+
+  "voxy.config.general.rendering": "Renderização do Voxy",
+  "voxy.config.general.rendering.tooltip": "Ativa ou desativa a renderização do Voxy",
+
+  "voxy.config.general.subDivisionSize": "Área de subdivisão (pixels²)",
+  "voxy.config.general.subDivisionSize.tooltip": "Tamanho máximo, em pixels², da AABB no espaço da tela antes de subdividi-la em LODs menores (menores significam maior qualidade)",
+
+  "voxy.config.general.renderDistance": "Distância de renderização",
+  "voxy.config.general.renderDistance.tooltip": "Distância de renderização do Voxy em chunks",
+
+  "voxy.config.general.environmental_fog": "Ativar neblina ambiental",
+  "voxy.config.general.environmental_fog.tooltip": "Ativa ou desativa a neblina ambiental na renderização do Voxy",
+
+  "voxy.config.general.ssao_mode": "Modo de SSAO",
+  "voxy.config.general.ssao_mode.tooltip": "Modo de oclusão ambiental no espaço da tela (Automático tenta escolher a melhor opção com menor impacto no desempenho)",
+  "voxy.config.general.ssao_mode.auto": "Automático",
+  "voxy.config.general.ssao_mode.basic": "Básico",
+  "voxy.config.general.ssao_mode.better": "Melhor",
+  "voxy.config.general.ssao_mode.best": "Melhor qualidade",
+
+  "voxy.config.general.adaptCloudDistance": "Distância adaptável das nuvens",
+  "voxy.config.general.adaptCloudDistance.tooltip": "Ativa ou desativa a distância adaptável das nuvens",
+  "voxy.config.general.cloudDistance": "Distância das nuvens",
+  "voxy.config.general.cloudDistance.tooltip": "Distância das nuvens em chunks (usada somente quando a distância adaptável das nuvens está desativada)",
+
+  "voxy.config.general.fogIntensity": "Intensidade da neblina",
+  "voxy.config.general.fogIntensity.tooltip": "Intensidade da neblina. Valores maiores deixam a neblina mais densa e reduzem a visibilidade",
+  "voxy.config.general.fogDensity": "Densidade da neblina",
+  "voxy.config.general.fogDensity.tooltip": "Densidade da neblina. Valores maiores deixam a neblina mais densa",
+  "voxy.config.general.skyFogDistance": "Distância da neblina do céu",
+  "voxy.config.general.skyFogDistance.tooltip": "Distância, em chunks, a partir da qual a neblina do céu começa a ser renderizada"
+}
